@@ -1,1 +1,2 @@
 NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8
+Fashion one,https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/playlist.m3u8
